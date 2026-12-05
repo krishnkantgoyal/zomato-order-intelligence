@@ -1,0 +1,17 @@
+# Python bytecode caches
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Rebuilt by scripts/partD_build_index.py
+chroma_store/
+
+# Written when the API runs (sample lines go in docs/verification_log.md)
+logs/
+
+# Editor / OS clutter
+.DS_Store
