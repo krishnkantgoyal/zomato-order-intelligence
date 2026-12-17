@@ -1,0 +1,14 @@
+run_id,model,data_version,params_json,cv_rmse_mean,cv_rmse_std,val_rmse,test_rmse,test_mae,test_r2,notes
+R01,LinearRegression,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,{},5.4067,0.1654,5.4175,,,,drop=first
+R02,KNN k=5,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""n_neighbors"": 5}",7.5487,0.2295,7.3472,,,,
+R03,KNN k=15,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""n_neighbors"": 15}",7.2315,0.2431,7.1046,,,,k chosen by 5-fold CV
+R04,Ridge,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""alpha"": 2.1544346900318843}",5.4066,0.1655,5.4164,,,,alpha chosen by CV
+R05,Lasso,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""alpha"": 0.01291549665014884}",5.4041,0.1654,5.4069,,,,alpha chosen by CV
+R06,ElasticNet,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""alpha"": 0.003593813663804626, ""l1_ratio"": 0.8}",5.4058,0.1653,5.4122,,,,alpha chosen by CV
+R07,Ridge alpha=100,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""alpha"": 100}",5.4676,0.17,5.4407,,,,strong penalty for comparison
+R08,RandomForest,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""min_samples_leaf"": 5, ""n_estimators"": 200}",5.8483,0.1662,5.7976,,,,OOB run settings
+R09,XGBoost (best iteration),243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""learning_rate"": 0.05, ""max_depth"": 4, ""n_estimators"": 140}",5.5678,0.1667,5.5506,,,,n_estimators from early stopping on val split
+R10,RandomForest GridSearch,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""max_depth"": 16, ""min_samples_leaf"": 5, ""n_estimators"": 200}",5.8482,0.1665,5.7986,,,,best of 8-config grid
+R11,XGBoost RandomizedSearch,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""colsample_bytree"": 0.85, ""learning_rate"": 0.02, ""max_depth"": 3, ""min_child_weight"": 1, ""n_estimators"": 600, ""subsample"": 0.85}",5.517,0.1784,5.5016,,,,best of 20 sampled configs
+R12,XGBoost shallow,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 300}",5.5257,0.1848,5.4936,,,,depth-2 comparison
+FINAL,Lasso,243f86b5baad4ccab41afab96bfb682413cedcd3d7280077672829f4a610c0c6,"{""alpha"": 0.01291549665014884}",5.4041,0.1654,5.4069,5.5724,4.1538,0.8573,refit of R05 on full train; val_rmse from the 80% fit
