@@ -1,0 +1,7 @@
+{
+ "threshold": 0.1,
+ "model": "(a) LogReg default",
+ "chosen_on": "train out-of-fold probabilities",
+ "cost_fn_inr": 120,
+ "cost_fp_inr": 15
+}
