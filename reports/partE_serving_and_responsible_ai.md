@@ -34,15 +34,15 @@ Each prediction writes one JSON line to logs/predictions.jsonl (gitignored): tim
 
 | metric | value |
 |---|---|
-| p50 latency (ms) | 6.905 |
-| p95 latency (ms) | 8.612 |
-| p99 latency (ms) | 9.415 |
-| mean latency (ms) | 7.165 |
+| p50 latency (ms) | 9.069 |
+| p95 latency (ms) | 13.574 |
+| p99 latency (ms) | 16.141 |
+| mean latency (ms) | 9.852 |
 | total predictions (counter) | 200 |
 | total errors (counter) | 1 |
 | flagged share of last 100 cancel-risk predictions (gauge) | 0.11 |
 
-**P99:** The average hides the slowest requests. P99 is what the unluckiest 1 in 100 customers waits, and that's what they feel and complain about. In our case: p99 is 9.4 ms as compared to mean of 7.2 ms.
+**P99:** The average hides the slowest requests. P99 is what the unluckiest 1 in 100 customers waits, and that's what they feel and complain about. In our case: p99 is 16.1 ms as compared to mean of 9.9 ms.
 
 ## 5. Drift (mlops/drift.py, scripts/partE_drift.py)
 
