@@ -338,6 +338,8 @@ Judge outputs that fell back to the stub: 0 of 16
 | 16 | 1 | 4 | 3 |
 Mean absolute difference: 1.875; share within one point: 0.500
 
+The judge gave every answer a 4 so it could not tell good answers from bad ones while my grades range from 1 to 5.
+
 **Failures:** 
 1. Retrieval failures: Q1 and Q5 have hit_at_3 = no in the failure table. The correct policy (RF-01, DL-02) never reached the model, so the answer was built from the wrong policies.
 2. Generation failures: Q3, Q7, Q12 and Q16 have hit_at_3 = yes. The right policy was in the context, but the small 0.5B model misread it. Q7 and Q12 say "yes" when the policy says "no", and Q16 says "not eligible" when the order qualifies.
