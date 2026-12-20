@@ -74,7 +74,7 @@ Reference: data/train.csv. PSI uses 10 bins with edges at the reference quantile
 
 Flags: PSI < 0.1 no drift; 0.1–0.2 monitor; > 0.2 significant drift. The shifted set shows significant drift for distance_km (and weather), the unshifted set none above 0.2.
 
-**Retraining rule:** We may retrain when any model feature has let say PSI > 0.2 (like distance in the shifted test, 4.89), or maybe when live RMSE/PR-AUC gets X% worse than what we had at release. We can even do monthly checks and release only if all the gates pass.
+**Retraining rule:** We may retrain when any model feature has PSI > 0.2 (like distance in the shifted test, 4.89), or maybe when live RMSE/PR-AUC gets let say 10% worse than what we had at release. We can even do monthly checks and release only if all the gates pass.
 
 ## 6. Responsible AI
 

@@ -39,13 +39,13 @@ pip install -r requirements.txt
 | `PYTHONPATH=. python scripts/partA_clean_and_audit.py` | All cleaning assertions passed. Cleaned row count: 11960 |
 | `PYTHONPATH=. python scripts/partB_eta.py` | FINAL test RMSE 5.5724 (baseline 14.7496, 62.2% lower) |
 | `PYTHONPATH=. python scripts/partB_cancel.py` | best CV PR-AUC 0.2615 (LogReg default); cost-optimal threshold 0.10 |
-| `PYTHONPATH=. python scripts/partB_neural.py` | parameters 4289 = 4289; early stop at epoch 21; test PR-AUC 0.2870 |
+| `PYTHONPATH=. python scripts/partB_neural.py` | parameters 4289 = 4289; early stop at epoch 25; test PR-AUC 0.2819 |
 | `PYTHONPATH=. python scripts/partC_customer_intelligence.py` | K = 3; RMSE global 1.1751 vs item-based 1.0055 |
 | `PYTHONPATH=. python scripts/partD_build_index.py` | Collection 'help_center' count: 18 |
 | `PYTHONPATH=. python scripts/partD_triage.py` | zero-shot accuracy 0.67, few-shot 0.98 |
 | `PYTHONPATH=. python scripts/partD_retrieval.py` | best: rerank, Hit@3 0.875, MRR 0.8631 |
 | `PYTHONPATH=. python scripts/partD_rag_guardrails.py` | chosen threshold 0.30 (combined rate 0.9583) |
-| `PYTHONPATH=. python scripts/partD_evaluation.py` | judge mean accuracy 3.8125 |
+| `PYTHONPATH=. python scripts/partD_evaluation.py` | judge mean accuracy 4.0000 |
 | `PYTHONPATH=. python tests/api_checks.py` | All API checks passed. |
 | `PYTHONPATH=. python mlops/pipeline_gates.py` | ALL GATES PASSED |
 | `PYTHONPATH=. python scripts/partE_monitoring.py` | P50 / P95 / P99 latency over 200 requests |
